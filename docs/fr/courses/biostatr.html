@@ -357,15 +357,15 @@ Biostatistique appliquée avec R<span class="fiche-tag">Fondations</span>
 </p>
 </div>
 <div class="fiche-meta">
-<p><span><i class="fa-solid fa-clock" aria-label="clock"></i> 18 heures · 9 séances · 3 semaines</span> <span><i class="fa-solid fa-calendar" aria-label="calendar"></i> 19/10 – 06/11/2026</span> <span><i class="fa-solid fa-euro-sign" aria-label="euro-sign"></i> 200€ (2000 MAD)</span></p>
+<p><span><i class="fa-solid fa-clock" aria-label="clock"></i> 12 heures · 6 séances · 2 semaines</span> <span><i class="fa-solid fa-calendar" aria-label="calendar"></i> 26/10 – 06/11/2026</span> <span><i class="fa-solid fa-euro-sign" aria-label="euro-sign"></i> 150€ (1500 MAD)</span></p>
 </div>
 </div>
 <div class="fiche-grid">
 <div>
 <section id="description-du-cours" class="level3">
 <h3 class="anchored" data-anchor-id="description-du-cours">Description du cours</h3>
-<p><strong>BIOSTATR</strong> est le cours de base du parcours MHDSR : une introduction pratique et rigoureuse à la biostatistique appliquée à la recherche en santé avec R. Il mène les participants d’un flux de travail propre en R et en manipulation de données jusqu’à l’inférence, la régression, l’analyse de survie, le traitement des données manquantes et la méta-analyse, le tout avec des rapports reproductibles sous Quarto.</p>
-<p>Aucune connaissance préalable en statistique ou en programmation n’est requise. Le cours met l’accent sur l’estimation, l’interprétation, la reproductibilité et l’utilisation appropriée des méthodes statistiques en recherche clinique. La méta-analyse y est enseignée comme une méthode biostatistique, et non comme un cours de méthodologie de revue.</p>
+<p><strong>BIOSTATR</strong> est le cours de base du parcours MHDSR : une introduction pratique et rigoureuse à la biostatistique appliquée à la recherche en santé avec R. Il mène les participants d’un flux de travail propre en R et en manipulation de données jusqu’à l’inférence, la régression, l’analyse de survie et le traitement des données manquantes par imputation multiple, le tout avec des rapports reproductibles sous Quarto.</p>
+<p>Aucune connaissance préalable en statistique ou en programmation n’est requise. Le cours met l’accent sur l’estimation, l’interprétation, la reproductibilité et l’utilisation appropriée des méthodes statistiques en recherche clinique.</p>
 </section>
 <section id="objectifs-dapprentissage" class="level3">
 <h3 class="anchored" data-anchor-id="objectifs-dapprentissage">Objectifs d’apprentissage</h3>
@@ -378,9 +378,7 @@ Biostatistique appliquée avec R<span class="fiche-tag">Fondations</span>
 <li>comparer des groupes avec des tests adaptés aux variables quantitatives et qualitatives ;</li>
 <li>ajuster et interpréter des régressions linéaire et logistique, avec confusion et interactions ;</li>
 <li>analyser des données de survie avec Kaplan-Meier, le test du log-rank et le modèle de Cox ;</li>
-<li>modéliser des effets non linéaires et dépendants du temps avec des modèles de survie flexibles ;</li>
-<li>traiter les données manquantes par imputation multiple et règles de Rubin ;</li>
-<li>conduire une méta-analyse : tailles d’effet, modèles à effets fixes et aléatoires, hétérogénéité, biais de publication.</li>
+<li>traiter les données manquantes par imputation multiple et règles de Rubin.</li>
 </ol>
 </section>
 </div>
@@ -401,7 +399,7 @@ Séance
 1
 </td>
 <td>
-<strong>Introduction à R</strong> : environnement, projets, scripts, objets et types, import/export, bonnes pratiques, rapports reproductibles
+<strong>Fondations R et manipulation des données</strong> : environnement, projets, scripts, objets et types, import/export, filtrage, transformation, jointures, pivots, dates, chaînes de caractères, recodage, contrôle qualité, rapports reproductibles
 </td>
 </tr>
 <tr>
@@ -409,7 +407,7 @@ Séance
 2
 </td>
 <td>
-<strong>Manipulation des données</strong> : filtrage, transformation, jointures, pivots, dates, chaînes de caractères, recodage, contrôle qualité
+<strong>Statistiques descriptives et visualisation</strong> : statistiques descriptives, distributions, tableaux de synthèse, Table 1, graphiques, stratification
 </td>
 </tr>
 <tr>
@@ -417,7 +415,7 @@ Séance
 3
 </td>
 <td>
-<strong>Statistiques descriptives et visualisation</strong> : statistiques descriptives, distributions, tableaux de synthèse, Table 1, graphiques, stratification
+<strong>Inférence statistique et tests d’hypothèses</strong> : estimation, intervalles de confiance, tests, tailles d’effet, puissance, taille d’échantillon, comparaisons quantitatives et qualitatives
 </td>
 </tr>
 <tr>
@@ -425,7 +423,7 @@ Séance
 4
 </td>
 <td>
-<strong>Inférence statistique et tests d’hypothèses</strong> : estimation, intervalles de confiance, tests, tailles d’effet, puissance, taille d’échantillon, comparaisons quantitatives et qualitatives
+<strong>Régression linéaire et logistique</strong> : coefficients ajustés, odds ratios, facteurs de confusion, interactions, diagnostics, prédictions, courbe ROC
 </td>
 </tr>
 <tr>
@@ -433,7 +431,7 @@ Séance
 5
 </td>
 <td>
-<strong>Régression linéaire et logistique</strong> : coefficients ajustés, odds ratios, facteurs de confusion, interactions, diagnostics, prédictions, courbe ROC
+<strong>Analyse de survie</strong> : censure, Kaplan-Meier, test du log-rank, modèle de Cox, hazard ratios, hypothèse des risques proportionnels
 </td>
 </tr>
 <tr>
@@ -441,31 +439,7 @@ Séance
 6
 </td>
 <td>
-<strong>Analyse de survie</strong> : censure, Kaplan-Meier, test du log-rank, modèle de Cox, hazard ratios, hypothèse des risques proportionnels
-</td>
-</tr>
-<tr>
-<td>
-7
-</td>
-<td>
-<strong>Modèles de survie flexibles</strong> : non-linéarité, splines, splines cubiques restreintes, modèles paramétriques flexibles, effets dépendants du temps, prédictions de survie
-</td>
-</tr>
-<tr>
-<td>
-8
-</td>
-<td>
 <strong>Données manquantes et imputation multiple</strong> : MCAR/MAR/MNAR, analyse en cas complets, imputation simple et multiple, modèle d’imputation, règles de Rubin, analyses de sensibilité
-</td>
-</tr>
-<tr>
-<td>
-9
-</td>
-<td>
-<strong>Méta-analyse</strong> : tailles d’effet, modèles à effets fixes et aléatoires, forest plot, hétérogénéité, méta-régression, biais de publication
 </td>
 </tr>
 </tbody></table>
@@ -496,7 +470,7 @@ Séances en direct, diapositives, notebooks, jeux de données, exercices
 Horaire
 </dt>
 <dd>
-Lun/mer/ven 18h00–20h00 (heure du Maroc) · 3 semaines
+Lun/mer/ven 18h00–20h00 (heure du Maroc) · 2 semaines
 </dd>
 <dt>
 Outils
